@@ -29,6 +29,7 @@ evaluate:
 
 figures:
 	$(RUN).unsupervised
+	$(RUN).robustness
 
 test:
 	$(PYTHON) -m unittest discover -s tests

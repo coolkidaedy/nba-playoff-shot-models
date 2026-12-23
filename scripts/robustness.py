@@ -121,3 +121,8 @@ def metrics(y, pred, w):
     mse = w @ (err**2) / total
     variance = w @ (y**2) / total - (w @ y / total) ** 2
     return np.column_stack([100 * w @ np.abs(err) / total, 100 * np.sqrt(mse), 1 - mse / variance])
+
+
+if __name__ == "__main__":
+    OUT.mkdir(parents=True, exist_ok=True)
+    tensor()

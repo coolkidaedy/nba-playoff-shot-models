@@ -23,7 +23,7 @@ The first run downloads shot records from the [NBA Data Archive](https://hugging
 | `make prepare` | Check shooting totals, construct profiles and pair consecutive verified games. |
 | `make validate` | Build benchmarks and tune regression, tree and weighted forecasts using nested chronological splits. |
 | `make evaluate` | Freeze benchmark settings and compute training and test errors. |
-| `make figures` | Explore shot profiles with PCA, clustering and tensor decomposition. |
+| `make figures` | Explore shot profiles with PCA, clustering and tensor decomposition. Recompute venue-adjusted variation and series bootstrap intervals. |
 | `make pivot` | Fit the revised models, measure lasso selection frequency, run paired series bootstraps and generate comparison figures. |
 
 ## Results
